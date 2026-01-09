@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1765409295 source:e:\tugasbesarsampah\sampah.cpp
+	"sampah.h"
+
+1765411232 e:\tugasbesarsampah\sampah.h
+	<string>
+	<iostream>
+
